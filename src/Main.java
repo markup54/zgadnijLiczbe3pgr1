@@ -1,3 +1,5 @@
+import java.util.Scanner;
+
 public class Main {
     public static void main(String[] args) {
         System.out.println("dzień dobry");
@@ -17,6 +19,19 @@ public class Main {
         //typ znakowy
         char znak = 'a';
 
+        /*
+        napisz program w którym zgadniesz liczbę wylosowaną z zakresu od 1 do 100
+         */
+        //losowanie liczby
+
+        int wylosowanaLiczba = (int)(Math.random()*100+1); //rzutowanie typów
+        System.out.println("Wylosowano liczbę "+wylosowanaLiczba);
+
+        //wpisywanie liczby z klawiatury
+        Scanner scanner = new Scanner(System.in);
+        System.out.println("Podaj liczbę ");
+        int wpisanaLiczba = scanner.nextInt();
+        System.out.println("wpisano "+wpisanaLiczba);
 
     }
 }
