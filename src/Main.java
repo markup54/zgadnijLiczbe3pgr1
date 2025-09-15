@@ -1,3 +1,4 @@
+import java.util.Random;
 import java.util.Scanner;
 
 public class Main {
@@ -76,6 +77,27 @@ public class Main {
                     default -> "Sprobuj innym razem";
                 }
         );
+        //Zgadujemy więcej razy
+        //np. 10
+
+        //losowanie liczby 2 sposob
+        Random random = new Random();
+        int wylosowanaWartosc = random.nextInt(1,101);
+        //petla for
+        for (int i = 0; i < 10; i++) {
+            System.out.println("Podaj liczbę ");
+            wpisanaLiczba = scanner.nextInt();
+            if(wpisanaLiczba == wylosowanaWartosc){
+                System.out.println("Brawo");
+                break;
+            }
+            else if(wpisanaLiczba > wylosowanaWartosc){
+                System.out.println("Wpisano za dużo");
+            }
+            else {
+                System.out.println("Wpisano za mało");
+            }
+        }
 
     }
 }
